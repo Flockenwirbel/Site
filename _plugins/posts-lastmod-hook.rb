@@ -4,11 +4,15 @@
 
 Jekyll::Hooks.register :posts, :post_init do |post|
 
-  commit_num = `git rev-list --count HEAD "#{ post.path }"`
+  # Follow renames, but ignore commits that only renamed the file (R100).
+  log = `git log --follow --name-status --pretty="format:%x01%ad" --date=iso -- "#{ post.path }"`
+  dates = log.split("\x01").reject(&:empty?).filter_map do |entry|
+    date, status = entry.lines.map(&:strip).reject(&:empty?)
+    date unless status&.start_with?("R100")
+  end
 
-  if commit_num.to_i > 1
-    lastmod_date = `git log -1 --pretty="%ad" --date=iso "#{ post.path }"`
-    post.data['last_modified_at'] = lastmod_date
+  if dates.size > 1
+    post.data['last_modified_at'] = dates.first
   end
 
 end

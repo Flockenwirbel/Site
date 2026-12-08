@@ -230,7 +230,7 @@ SCP-CN-e2cc4298 已被收容. 研究人员 F?dor Kleme?ski 于 2026 年 6 月 12
 > Mój stepowy skowroneczku 
 
 <figure style="text-align: center; margin: 1.5rem 0;">
-  <img src="../assets/img/posts/2026-06-09-czerwcowe-głupoty/839377cc6efc3f06062344d8c41aacf8.jpg" alt="" style="max-width: 100%;">
+  <img src="../assets/img/posts/2026-06-09-june-nonsense/839377cc6efc3f06062344d8c41aacf8.jpg" alt="" style="max-width: 100%;">
   <figcaption style="font-size: 0.85rem; color: #999; margin-top: 0.5rem;">摄于西大操场旁</figcaption>
 </figure>
 
