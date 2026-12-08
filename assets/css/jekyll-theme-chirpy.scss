@@ -17,35 +17,19 @@
   font-display: swap;
 }
 
-/* ===== Source Serif 4 (body serif) ===== */
+/* ===== Newsreader (body serif) ===== */
 @font-face {
-  font-family: 'Source Serif 4';
-  src: url('/assets/fonts/SourceSerif4-Regular.woff2') format('woff2');
-  font-weight: 400;
+  font-family: 'Newsreader';
+  src: url('/assets/fonts/Newsreader-Variable.woff2') format('woff2');
+  font-weight: 200 800;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Source Serif 4';
-  src: url('/assets/fonts/SourceSerif4-Bold.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Source Serif 4';
-  src: url('/assets/fonts/SourceSerif4-Italic.woff2') format('woff2');
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Source Serif 4';
-  src: url('/assets/fonts/SourceSerif4-BoldItalic.woff2') format('woff2');
-  font-weight: 700;
+  font-family: 'Newsreader';
+  src: url('/assets/fonts/Newsreader-Italic-Variable.woff2') format('woff2');
+  font-weight: 200 800;
   font-style: italic;
   font-display: swap;
 }
@@ -86,8 +70,9 @@ button, summary, details, dd, dt,
 header, footer, nav, main, article, section, aside, figure, address, time,
 input, textarea, select, fieldset, legend {
   font-family:
-    'Source Serif 4', 'LXGW WenKai', 'Noto Serif SC', 'Noto Serif',
+    'Newsreader', 'LXGW WenKai', 'Noto Serif SC', 'Noto Serif',
     serif !important;
+  font-optical-sizing: auto;
 }
 /* Code / monospace blocks keep monospace fallback */
 code,

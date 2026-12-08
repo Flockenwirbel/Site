@@ -1,18 +1,18 @@
 @import url('https://giscus.app/themes/dark_dimmed.css');
 
 @font-face {
-  font-family: 'Source Serif 4';
-  src: url('https://taniecsniegu.net/assets/fonts/SourceSerif4-Regular.woff2') format('woff2');
-  font-weight: 400;
+  font-family: 'Newsreader';
+  src: url('https://taniecsniegu.net/assets/fonts/Newsreader-Variable.woff2') format('woff2');
+  font-weight: 200 800;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Source Serif 4';
-  src: url('https://taniecsniegu.net/assets/fonts/SourceSerif4-Bold.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
+  font-family: 'Newsreader';
+  src: url('https://taniecsniegu.net/assets/fonts/Newsreader-Italic-Variable.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: italic;
   font-display: swap;
 }
 
@@ -56,11 +56,12 @@ input,
 textarea,
 select {
   font-family:
-    'Source Serif 4',
+    'Newsreader',
     'LXGW WenKai',
     'Noto Serif SC',
     'Noto Serif',
     serif !important;
+  font-optical-sizing: auto;
 }
 
 body {
