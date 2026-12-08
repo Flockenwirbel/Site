@@ -36,17 +36,38 @@ slug: december-nonsense
 
 ---
 
-![台上弹伴奏](/assets/img/posts/2026-12-05-december-nonsense/1.jpg)
-
-![一二·九歌咏比赛舞台全景](/assets/img/posts/2026-12-05-december-nonsense/2.jpg)
-
-![后台三人合影](/assets/img/posts/2026-12-05-december-nonsense/3.jpg)
-
-![后台大合影](/assets/img/posts/2026-12-05-december-nonsense/4.jpg)
-
-![台上大合影](/assets/img/posts/2026-12-05-december-nonsense/5.jpg)
-
-![散场后与朋友们](/assets/img/posts/2026-12-05-december-nonsense/6.jpg)
+<div class="photo-rows">
+  <div class="photo-row">
+    <figure style="--ar: 1.5">
+      <img src="/assets/img/posts/2026-12-05-december-nonsense/1.jpg" alt="台上弹伴奏">
+      <figcaption>1</figcaption>
+    </figure>
+    <figure style="--ar: 1.771">
+      <img src="/assets/img/posts/2026-12-05-december-nonsense/2.jpg" alt="一二·九歌咏比赛舞台全景">
+      <figcaption>2</figcaption>
+    </figure>
+  </div>
+  <div class="photo-row">
+    <figure style="--ar: 1.5">
+      <img src="/assets/img/posts/2026-12-05-december-nonsense/3.jpg" alt="后台三人合影">
+      <figcaption>3</figcaption>
+    </figure>
+    <figure style="--ar: 1.5">
+      <img src="/assets/img/posts/2026-12-05-december-nonsense/4.jpg" alt="后台大合影">
+      <figcaption>4</figcaption>
+    </figure>
+  </div>
+  <div class="photo-row">
+    <figure style="--ar: 1.5">
+      <img src="/assets/img/posts/2026-12-05-december-nonsense/5.jpg" alt="台上大合影">
+      <figcaption>5</figcaption>
+    </figure>
+    <figure style="--ar: 1.333">
+      <img src="/assets/img/posts/2026-12-05-december-nonsense/6.jpg" alt="散场后与朋友们">
+      <figcaption>6</figcaption>
+    </figure>
+  </div>
+</div>
 
 P.S. 从苏指那里偷来P6。感谢jm出图1和3，虽然有一张模糊大头像会员制餐厅一样（
 
